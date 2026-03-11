@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Marvel Heroes</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<h1>MARVEL HEROES</h1>
+
+<div class="controls">
+
+<input type="text" id="searchInput" placeholder="Buscar héroe...">
+
+<select id="limitSelect">
+<option value="5">5</option>
+<option value="10" selected>10</option>
+<option value="20">20</option>
+</select>
+
+<button id="firstBtn">Primera</button>
+<button id="prevBtn">Anterior</button>
+<button id="nextBtn">Siguiente</button>
+<button id="lastBtn">Última</button>
+
+</div>
+
+<p id="pageIndicator"></p>
+
+<div id="loader">Cargando héroes...</div>
+
+<div id="characters"></div>
+
+<script type="module" src="js/main.js"></script>
+
+</body>
+</html>
